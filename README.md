@@ -1,1 +1,9 @@
-# systems-programming-3
+# Work 3 - Course Assignments
+
+**Course:** System Programming (תכנות מערכות)
+
+---
+
+### Student Details:
+* **Ilan Lashinker** - ID: `324946839`
+* **Darii Sandalov** - ID: `345975858`
